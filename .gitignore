@@ -1,0 +1,13 @@
+# working files, source PDFs, models and scratch output are not part of the repo
+work/
+models/
+images/
+Files/
+*.onnx
+*.log
+before-after.png
+preview.png
+sample-page*.html
+# demo font (trial licence) – add the licensed font file locally before publishing
+site/assets/zuume-bold.otf
+site/assets/*.otf
